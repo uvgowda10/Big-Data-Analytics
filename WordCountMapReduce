@@ -1,0 +1,23 @@
+C:\Windows\System32>start-all.cmd
+
+C:\Windows\System32>jps
+
+C:\Windows\System32>hadoop fs -mkdir input
+
+C:\Windows\System32>hadoop fs -mkdir /input
+
+C:\Windows\System32>hadoop fs -put C:\Users\user\OneDrive\Documents\FILES\page1.txt /input
+
+C:\Windows\System32>hadoop fs -ls /input
+
+C:\Windows\System32>hadoop jar C:\Users\user\OneDrive\Documents\JARFILES\WordCountMapReduce.jar com.mapreduce.wc/WordCount  /input/page1.txt /output
+        
+C:\Windows\System32>hadoop dfs -cat /output/*
+
+C:\Windows\System32>hadoop dfs -get /output/part-r-00000 C:\Users\user\OneDrive\Documents\FILES\textfile.txt
+
+C:\Windows\System32>hadoop fs -rm -r /input/page1.txt
+
+C:\Windows\System32>hadoop fs -rm -r /output
+
+C:\Windows\System32>stop-all.cmd
